@@ -30,6 +30,7 @@
 
 ## ファイル
 
-- `index.html`：ページ本体
+- `index.html`：トップページ
+- `venihana.html` `hotchicken.html` `buzz.html` `satsuma.html`：事業ごとのページ
 - `news.json`：お知らせ
 - `img/`：写真・ロゴ　`video/`：動画
