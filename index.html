@@ -28,21 +28,21 @@ a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--red)
 
 <style>
 .ld{position:fixed;inset:0;z-index:99;background:#fff;display:grid;place-content:center;justify-items:center;gap:14px;transition:opacity .6s,visibility .6s}
-.ld b{font:700 54px/1 var(--min);letter-spacing:.08em;color:var(--ink)}.ld span{font:13px var(--en);letter-spacing:.06em}
+.ld img{width:min(220px,50vw);height:auto}.ld span{font:13px var(--en);letter-spacing:.06em}
 .ld.out{opacity:0;visibility:hidden}html:not(.js) .ld{display:none}
 </style>
-<div class="ld" id="ld" aria-hidden="true"><b>JTC</b><span>Loading...</span></div>
+<div class="ld" id="ld" aria-hidden="true"><img src="img/logo-full.png" alt="" width="220" height="210"><span>Loading...</span></div>
 
 <style>
 .top{position:sticky;top:0;z-index:30;height:80px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 40px;border-bottom:1px solid #ececec}
-.logo{display:flex;align-items:baseline;gap:10px;white-space:nowrap;color:var(--ink)}.logo b{font:700 21px/1 var(--min);letter-spacing:.1em}.logo small{font:11px var(--en);letter-spacing:.12em}
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap;color:var(--ink)}.logo img{width:40px;height:40px;object-fit:contain}.logo b{font:700 21px/1 var(--min);letter-spacing:.1em}.logo small{font:11px var(--en);letter-spacing:.12em}
 .top nav{display:flex;gap:clamp(16px,2.4vw,34px);font-size:14px;font-weight:500;white-space:nowrap;color:var(--ink)}
 .top nav a{min-height:44px;display:flex;align-items:center;position:relative}.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transition:transform .3s;transform-origin:left}.top nav a:hover::after{transform:none}
 .top details{display:none}
 @media(max-width:900px){.top{padding:0 16px;height:64px}.top nav.pc{display:none}.top details{display:block}.top summary{list-style:none;cursor:pointer;width:44px;height:44px;display:grid;place-content:center;gap:7px}.top summary::-webkit-details-marker{display:none}.top summary i{display:block;width:26px;height:1px;background:var(--ink);transition:transform .3s}.top details[open] summary i:first-child{transform:translateY(4px) rotate(25deg)}.top details[open] summary i:last-child{transform:translateY(-4px) rotate(-25deg)}
 .top details nav{position:fixed;left:0;right:0;top:64px;bottom:0;background:#fff;flex-direction:column;gap:0;padding:12px 24px;font-size:20px}.top details nav a{min-height:64px;border-bottom:1px solid #eee}.logo small{display:none}}
 </style>
-<header class="top"><a class="logo" href="#top"><b>株式会社JTC</b><small>JAPAN × TRUST × CREATION</small></a>
+<header class="top"><a class="logo" href="#top"><img src="img/logo-mark.png" alt="" width="40" height="40"><b>株式会社JTC</b><small>JAPAN × TRUST × CREATION</small></a>
 <nav class="pc" aria-label="メインメニュー"><a href="#about">私たちについて</a><a href="#business">事業</a><a href="#news">お知らせ</a><a href="#recruit">採用情報</a><a href="#company">会社概要</a><a href="#contact">お問い合わせ</a></nav>
 <details id="menu"><summary aria-label="メニュー"><i></i><i></i></summary><nav aria-label="メニュー"><a href="#about">私たちについて</a><a href="#business">事業</a><a href="#news">お知らせ</a><a href="#recruit">採用情報</a><a href="#company">会社概要</a><a href="#contact">お問い合わせ</a></nav></details>
 </header>
@@ -147,7 +147,7 @@ a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--red)
 <article class="bz" id="venihana"><div class="md"><div class="c1"><video src="video/v-plate.mp4" poster="video/v-plate.jpg" muted loop playsinline autoplay></video></div><div class="c2"><img src="img/venihana-1.jpg" alt="夜景が見えるVENIHANAの店内"></div></div>
 <div><p class="en">CAFE &amp; BAR</p><h3>VENIHANA</h3>
 <p class="rv">昼と夜で表情を変える、癒しのセミプライベート空間。日中はアサイーボウルやヘルシープレートなど、栄養バランスを意識したランチとカフェを。夜は一転、こだわりのドリンクとシーシャを楽しむ大人の隠れ家バーになります。</p>
-<p class="ad rv">鹿児島市中央町3-1 第一NTビル3階　お酒とシーシャのご利用は20歳以上の方に限ります。</p>
+<p class="ad rv">鹿児島市中央町3-1 第一NTビル3階　店内禁煙になっております。</p>
 <div class="lk rv"><a href="https://venihana.com/">公式サイト</a><a href="https://www.instagram.com/cafebar_venihana">Instagram</a><a href="https://www.tiktok.com/@cafebar.venihana">TikTok</a><a href="https://www.google.com/maps/search/?api=1&query=鹿児島市中央町3-1+第一NTビル">地図</a></div>
 <a class="btn rv" href="venihana.html">詳しく見る</a></div></article>
 
@@ -198,8 +198,10 @@ a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--red)
 </style>
 <section class="sec rec" id="recruit"><div class="in">
 <div class="hd"><h2>RECRUIT</h2><p>採用情報</p></div>
-<ul class="jobs"><li class="rv"><b>CAFE&amp;BAR VENIHANA</b><span>正社員</span><span><strong>200,000円〜</strong><small>社保・雇用保険完備</small></span></li>
-<li class="rv"><b>CAFE&amp;BAR VENIHANA</b><span>アルバイト</span><span><strong>時給1,000円〜</strong></span></li></ul>
+<ul class="jobs"><li class="rv"><b>CAFE&amp;BAR VENIHANA</b><span>正社員</span><span><strong>250,000円〜</strong><small>社保・雇用保険完備</small></span></li>
+<li class="rv"><b>CAFE&amp;BAR VENIHANA</b><span>アルバイト</span><span><strong>時給1,100円〜</strong></span></li>
+<li class="rv"><b>HOT CHICKEN GANG</b><span>アルバイト</span><span><strong>時給1,100円〜</strong></span></li>
+<li class="rv"><b>株式会社JTC</b><span>経理事務</span><span><strong>時給1,100円〜</strong></span></li></ul>
 <div class="btns"><a class="btn dk" href="#contact" data-topic="採用について">採用について問い合わせる</a></div>
 </div></section>
 
@@ -214,7 +216,7 @@ a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--red)
 <div class="rv"><dt>登記日</dt><dd>2025年9月1日</dd></div>
 <div class="rv"><dt>代表取締役</dt><dd>福山未来</dd></div>
 <div class="rv"><dt>資本金</dt><dd>3,000,000円</dd></div>
-<div class="rv"><dt>所在地</dt><dd>〒890-0046 鹿児島県鹿児島市西田2-28-8 第11川北ビル5F<br><a href="https://www.google.com/maps/search/?api=1&query=鹿児島市西田2-28-8+第11川北ビル">地図を見る</a></dd></div>
+<div class="rv"><dt>所在地</dt><dd>〒892-0847 鹿児島市西千石町17番27号 第2NADEHIKO BLD6階<br><a href="https://www.google.com/maps/search/?api=1&query=鹿児島市西千石町17-27">地図を見る</a></dd></div>
 <div class="rv"><dt>事業内容</dt><dd>VENIHANA／HOT CHICKEN GANG／バズりの窓口／SATSUMA ISHIN PROJECT</dd></div>
 <div class="rv"><dt>顧問先</dt><dd>弁護士法人 染川法律事務所<br>辻・本郷 税理士法人<br>税理士法人ともにパートナーズ<br>はなふさ社労士事務所</dd></div>
 </dl></div></section>
@@ -247,7 +249,7 @@ footer li a{display:inline-flex;min-height:38px;align-items:center}footer li a:h
 .brands h2{font:500 13px var(--en);letter-spacing:.2em;margin-bottom:14px;text-align:center}
 .brands ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.brands a{position:relative;display:grid;place-items:center;aspect-ratio:16/9;overflow:hidden;color:#fff;text-align:center;font:800 13px/1.3 var(--en);letter-spacing:.08em}
 .brands a img,.brands a video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.5);transition:transform .6s}.brands a:hover img{transform:scale(1.06)}.brands span{position:relative;padding:0 8px}
-.cpy{text-align:center;font:12px var(--en);color:#555;margin-top:50px}
+.flogo{display:inline-block;width:150px;height:auto;margin-bottom:18px}.cpy{text-align:center;font:12px var(--en);color:#555;margin-top:50px}
 .pt{position:fixed;right:0;bottom:0;z-index:25;width:60px;height:60px;background:var(--ink);color:#fff;display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}.pt.on{opacity:1;visibility:visible}
 @media(max-width:800px){footer .g{grid-template-columns:1fr 1fr}.brands{grid-column:1/3}}
 </style>
@@ -259,7 +261,7 @@ footer li a{display:inline-flex;min-height:38px;align-items:center}footer li a:h
 <li><a href="hotchicken.html"><img src="video/h-burger.jpg" alt=""><span>HOT CHICKEN<br>GANG</span></a></li>
 <li><a href="buzz.html"><img src="img/buzz-2.jpg" alt=""><span>バズりの窓口</span></a></li>
 <li><a href="satsuma.html"><img src="video/s-sakura.jpg" alt=""><span>SATSUMA<br>ISHIN PROJECT</span></a></li></ul></div>
-</div><p class="cpy">〒890-0046 鹿児島県鹿児島市西田2-28-8 第11川北ビル5F<br>Copyright © JTC All rights reserved.</p></footer>
+</div><p class="cpy"><img class="flogo" src="img/logo-full.png" alt="JTC JAPAN × TRUST × CREATION" width="150" height="143"><br>〒892-0847<br>鹿児島市西千石町17番27号 第2NADEHIKO BLD6階<br>Copyright © JTC All rights reserved.</p></footer>
 <a class="pt" id="pt" href="#top" aria-label="ページの先頭へ"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 16V2M3 8l6-6 6 6"/></svg></a>
 
 <script>{
